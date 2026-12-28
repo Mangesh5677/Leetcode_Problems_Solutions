@@ -302,6 +302,7 @@
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/Mangesh5677/Leetcode_Problems_Solutions/tree/main/1475-final-prices-with-a-special-discount-in-a-shop/) | Easy |
 | [1480-running-sum-of-1d-array](https://github.com/Mangesh5677/Leetcode_Problems_Solutions/tree/main/1480-running-sum-of-1d-array/) | Easy |
 | [1528-shuffle-string](https://github.com/Mangesh5677/Leetcode_Problems_Solutions/tree/main/1528-shuffle-string/) | Easy |
+| [1534-count-good-triplets](https://github.com/Mangesh5677/Leetcode_Problems_Solutions/tree/main/1534-count-good-triplets/) | Easy |
 | [1572-matrix-diagonal-sum](https://github.com/Mangesh5677/Leetcode_Problems_Solutions/tree/main/1572-matrix-diagonal-sum/) | Easy |
 | [1582-special-positions-in-a-binary-matrix](https://github.com/Mangesh5677/Leetcode_Problems_Solutions/tree/main/1582-special-positions-in-a-binary-matrix/) | Easy |
 | [1646-get-maximum-in-generated-array](https://github.com/Mangesh5677/Leetcode_Problems_Solutions/tree/main/1646-get-maximum-in-generated-array/) | Easy |
@@ -619,6 +620,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1291-sequential-digits](https://github.com/Mangesh5677/Leetcode_Problems_Solutions/tree/main/1291-sequential-digits/) | Medium |
+| [1534-count-good-triplets](https://github.com/Mangesh5677/Leetcode_Problems_Solutions/tree/main/1534-count-good-triplets/) | Easy |
 | [3345-smallest-divisible-digit-product-i](https://github.com/Mangesh5677/Leetcode_Problems_Solutions/tree/main/3345-smallest-divisible-digit-product-i/) | Easy |
 ## Game Theory
 | Problem Name | Difficulty |

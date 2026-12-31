@@ -90,6 +90,7 @@
 | [1189-maximum-number-of-balloons](https://github.com/Mangesh5677/Leetcode_Problems_Solutions/tree/main/1189-maximum-number-of-balloons/) | Easy |
 | [1394-find-lucky-integer-in-an-array](https://github.com/Mangesh5677/Leetcode_Problems_Solutions/tree/main/1394-find-lucky-integer-in-an-array/) | Easy |
 | [1436-destination-city](https://github.com/Mangesh5677/Leetcode_Problems_Solutions/tree/main/1436-destination-city/) | Easy |
+| [1636-sort-array-by-increasing-frequency](https://github.com/Mangesh5677/Leetcode_Problems_Solutions/tree/main/1636-sort-array-by-increasing-frequency/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Mangesh5677/Leetcode_Problems_Solutions/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2215-find-the-difference-of-two-arrays](https://github.com/Mangesh5677/Leetcode_Problems_Solutions/tree/main/2215-find-the-difference-of-two-arrays/) | Easy |
 | [2784-check-if-array-is-good](https://github.com/Mangesh5677/Leetcode_Problems_Solutions/tree/main/2784-check-if-array-is-good/) | Easy |
@@ -308,6 +309,7 @@
 | [1534-count-good-triplets](https://github.com/Mangesh5677/Leetcode_Problems_Solutions/tree/main/1534-count-good-triplets/) | Easy |
 | [1572-matrix-diagonal-sum](https://github.com/Mangesh5677/Leetcode_Problems_Solutions/tree/main/1572-matrix-diagonal-sum/) | Easy |
 | [1582-special-positions-in-a-binary-matrix](https://github.com/Mangesh5677/Leetcode_Problems_Solutions/tree/main/1582-special-positions-in-a-binary-matrix/) | Easy |
+| [1636-sort-array-by-increasing-frequency](https://github.com/Mangesh5677/Leetcode_Problems_Solutions/tree/main/1636-sort-array-by-increasing-frequency/) | Easy |
 | [1646-get-maximum-in-generated-array](https://github.com/Mangesh5677/Leetcode_Problems_Solutions/tree/main/1646-get-maximum-in-generated-array/) | Easy |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/Mangesh5677/Leetcode_Problems_Solutions/tree/main/1662-check-if-two-string-arrays-are-equivalent/) | Easy |
 | [1672-richest-customer-wealth](https://github.com/Mangesh5677/Leetcode_Problems_Solutions/tree/main/1672-richest-customer-wealth/) | Easy |
@@ -373,6 +375,7 @@
 | [1200-minimum-absolute-difference](https://github.com/Mangesh5677/Leetcode_Problems_Solutions/tree/main/1200-minimum-absolute-difference/) | Easy |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Mangesh5677/Leetcode_Problems_Solutions/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Mangesh5677/Leetcode_Problems_Solutions/tree/main/1464-maximum-product-of-two-elements-in-an-array/) | Easy |
+| [1636-sort-array-by-increasing-frequency](https://github.com/Mangesh5677/Leetcode_Problems_Solutions/tree/main/1636-sort-array-by-increasing-frequency/) | Easy |
 | [1913-maximum-product-difference-between-two-pairs](https://github.com/Mangesh5677/Leetcode_Problems_Solutions/tree/main/1913-maximum-product-difference-between-two-pairs/) | Easy |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Mangesh5677/Leetcode_Problems_Solutions/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2784-check-if-array-is-good](https://github.com/Mangesh5677/Leetcode_Problems_Solutions/tree/main/2784-check-if-array-is-good/) | Easy |
